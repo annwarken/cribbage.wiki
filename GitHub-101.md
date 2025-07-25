@@ -4,6 +4,7 @@ git pull .................... to update your local repository (do this everytime
 
 git status .................. to see if there is anything to be pulled/committed/added/pushed or whatever
 
+
 to push to repo:
 
 git add <filename> .......... or you can use 'git add .' to add all files
